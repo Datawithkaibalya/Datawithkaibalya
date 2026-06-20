@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Kaibalya Prasad Rout 👋
 
-<!--
-**Datawithkaibalya/Datawithkaibalya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE Graduate
 
-Here are some ideas to get you started:
+📊 Aspiring Data Scientist
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Skills:
+- Python
+- SQL
+- Pandas
+- NumPy
+- Machine Learning
+- Power BI
+- Tableau
+
+🚀 Projects:
+- Customer Churn Prediction
+- Fraud Detection System
+- Sales Forecasting
+- Employee Salary EDA
+
+🌱 Currently Learning:
+- Advanced Machine Learning
+- AWS Cloud
+- MLOps
+
+📫 LinkedIn:
+www.linkedin.com/in/kaibalya-prasad-rout-165801391
+
+💼 Open to Internships and Entry-Level Data Roles
