@@ -2,7 +2,7 @@
 
 🎓 B.Tech CSE Graduate
 
-📊 Aspiring Data Scientist
+📊  Data Scientist
 
 💻 Skills:
 - Python
